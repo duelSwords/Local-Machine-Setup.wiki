@@ -1,4 +1,4 @@
-Welcome to the Language-Setup wiki!
+Welcome to the Local-Machine-Setup wiki!
 
 ## Local Machine
 - [Local Machine Setup](Setup)
