@@ -6,3 +6,6 @@ Welcome to the Local-Machine-Setup wiki!
 ## Languages
 - [Javascript/Node](Javascript)
 - [Ruby/Rails](Ruby)
+
+## VS Code Extensions
+- [Extensions](Extensions)
