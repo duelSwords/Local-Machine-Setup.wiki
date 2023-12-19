@@ -6,7 +6,7 @@
   ```
   npm install -g jshint jscs
   ```
-3. Add the following to your profile setup:
+3. Add the following to your profile setup: (.zshrc)
   ```bash
   export NVM_ROOT=/usr/local/opt/nvm
   export NVM_DIR="$HOME/.nvm"
