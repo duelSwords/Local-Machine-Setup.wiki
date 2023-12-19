@@ -41,3 +41,37 @@
 ## Visual Studio Code
 1. [Install VSC](https://code.visualstudio.com/download)
 2. Add the `Code` PATH. `command + shift + p` then type in "Shell Command: Install 'code' command in PATH"
+
+### VSC Extensions
+1. Export 
+   ```
+   code --list-extensions > extensions.txt
+   ```
+2. Import
+   ```
+   cat extensions.txt| xargs -L1 code --install-extension
+   ```
+
+## Terminal 
+1. Using [oh-my-zsh](https://ohmyz.sh/) terminal 
+    ```
+    sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+    ```
+2. Clone powerlevel10k
+   ```
+   git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes/powerlevel10k
+   ```
+3. Set the theme in the .zshrc file
+   ```
+   Set ZSH_THEME="powerlevel10k/powerlevel10k"
+   ```
+4. Install the MesloLGS NF fonts (if not already installed)
+   ```
+   https://github.com/romkatv/powerlevel10k#meslo-nerd-font-patched-for-powerlevel10k
+   ```
+5. In terminal(iTerm2, ubuntu) edit setting to use font MesloLGS NF fonts   
+6. In VSCode in setting.json
+   ```
+   "terminal.integrated.fontFamily": "MesloLGS NF"
+   ```
+
