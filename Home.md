@@ -2,4 +2,4 @@ Welcome to the Language-Setup wiki!
 
 
 - [Javascript/Node](Javascript)
-- [Ruby](Ruby)
+- [Ruby/Rails](Ruby)
